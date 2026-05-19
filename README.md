@@ -1,23 +1,36 @@
 # whoami
 
-A personal CV / résumé website built with React, TypeScript, and Vite. Presents career history, education, non-profit work, and a tech stack — all in a clean, animated single-page layout with bilingual support.
+A personal CV / résumé website built with React, TypeScript, and Vite. Presents career history, education, non-profit work, a tech stack, and links — all in a clean, animated single-page layout with bilingual (English / Swedish) support.
 
 ## Sections
 
-- **About me** — short bio and LinkedIn contact link
+- **About me** — portrait, short bio, and LinkedIn contact link
 - **Career** — work history with employer logos, roles, and bullet-point descriptions
 - **Education** — academic and vocational qualifications
 - **Non-profit** — voluntary organisation roles and board positions
 - **Tech Stack** — interactive flip-card grid of tools and technologies
+- **Links** — LinkedIn, GitHub, and thesis publication
 
 ## Features
 
-- Bilingual (English / Swedish) via a simple i18n dictionary
+- Bilingual (English / Swedish) via a structured i18n dictionary
 - Language persisted in the URL query string (`?lang=en` / `?lang=sv`) and `localStorage`
 - Entrance and section-transition animations powered by [anime.js](https://animejs.com/)
-- Animated floating star particles and octagonal dot-grid background
-- Responsive layout for desktop and mobile
-- Deployed to GitHub Pages via GitHub Actions
+- Animated floating star particles over a dot-grid background
+- Mobile-responsive layout
+- Deployed to GitHub Pages via GitHub Actions workflow that builds `dist/` with Vite
+
+## Project structure
+
+```
+src/
+├── sections/          # One component per page section
+├── components/        # Shared/reusable components (Topbar, TechCard, entry cards, …)
+├── styles/            # Split CSS — one file per concern, imported via App.css
+├── utils/             # asset() helper, parseInlineLinks()
+├── i18n/              # Translation dictionaries and shared types
+└── App.tsx            # Shell: routing, animations, layout
+```
 
 ## Scripts
 
@@ -39,4 +52,4 @@ Translations live in `src/i18n/`:
 
 ## Deployment
 
-Pushing to `main` triggers the GitHub Actions workflow (`.github/workflows/deploy-static.yml`), which builds the app and deploys the `dist/` folder to GitHub Pages.
+The GitHub Actions workflow (`.github/workflows/deploy-static.yml`) builds the app with `npm run build` and deploys the `dist/` folder to GitHub Pages on manual trigger.
