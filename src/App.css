@@ -547,4 +547,54 @@ body {
   .about-text {
     width: 100%;
   }
+
+  /* Centre LinkedIn button on mobile */
+  .contact-link {
+    align-self: center;
+  }
+
+  /* Stack entry headers vertically on mobile */
+  .entry-header {
+    display: grid;
+    grid-template-columns: 52px 1fr;
+    grid-template-rows: auto auto;
+    align-items: start;
+    gap: 0.5rem 0.75rem;
+  }
+
+  .entry-logo {
+    grid-column: 1;
+    grid-row: 1 / 3;
+    align-self: start;
+    margin-top: 2px;
+  }
+
+  .entry-meta {
+    grid-column: 2;
+    grid-row: 1;
+  }
+
+  .entry-period {
+    grid-column: 2;
+    grid-row: 2;
+    margin-left: 0;
+    font-size: 0.82rem;
+  }
+
+  .entry-right {
+    grid-column: 2;
+    grid-row: 2;
+    align-items: flex-start;
+    margin-left: 0;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 0.25rem 0.5rem;
+  }
+
+  .entry-logo-placeholder {
+    grid-column: 1;
+    grid-row: 1 / 3;
+    align-self: start;
+    margin-top: 2px;
+  }
 }
