@@ -1,0 +1,71 @@
+.about-section {
+  display: flex;
+  flex-direction: row;
+  align-items: stretch;
+  gap: 2rem;
+  text-align: left;
+}
+
+.portrait {
+  width: 360px;
+  flex-shrink: 0;
+  object-fit: cover;
+  border-radius: 12px;
+  opacity: 0; /* anime.js will reveal */
+  -webkit-mask-image: linear-gradient(to right, transparent 0%, black 2%, black 50%, transparent 100%);
+  mask-image: linear-gradient(to left, transparent 0%, black 2%, black 90%, transparent 100%);
+}
+
+.about-text {
+  width: 360px;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.85);
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 1.75rem;
+  opacity: 0; /* anime.js will reveal */
+}
+
+.about-text h2 {
+  margin-top: 0;
+  font-size: 1.5rem;
+}
+
+.about-text p {
+  line-height: 1.8;
+  color: #4b5563;
+  font-size: 1.05rem;
+  white-space: pre-line;
+}
+
+.contact-link {
+  display: inline-flex;
+  align-self: flex-start;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 1.25rem;
+  padding: 0.55rem 1.25rem;
+  background: #ffffff;
+  color: #0a66c2;
+  font-size: 0.9rem;
+  font-weight: 600;
+  border-radius: 0.5rem;
+  border: 1.5px solid #0a66c2;
+  text-decoration: none;
+  transition: background 0.15s, transform 0.15s;
+}
+
+.contact-link:hover {
+  background: #e8f0fe;
+  transform: translateY(-1px);
+}
+
+.contact-link-logo {
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+}
+
