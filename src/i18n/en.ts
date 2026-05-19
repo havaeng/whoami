@@ -122,6 +122,30 @@ export const en: TranslationDictionary = {
             label: 'Tech Stack',
             title: 'Tech Stack',
         },
+        links: {
+            label: 'Links',
+            title: 'Links',
+            items: [
+                {
+                    label: 'LinkedIn',
+                    url: 'https://www.linkedin.com/in/havaeng/',
+                    logo: '/linkedin.png',
+                    description: 'linkedin.com/in/havaeng',
+                },
+                {
+                    label: 'GitHub',
+                    url: 'https://github.com/havaeng',
+                    logo: '/github.png',
+                    description: 'github.com/havaeng',
+                },
+                {
+                    label: 'Bachelor\'s Thesis',
+                    url: 'https://mau.diva-portal.org/smash/record.jsf?pid=diva2%3A1903916&dswid=-9987',
+                    logo: '/mau.png',
+                    description: 'Eco-driving tools for train drivers — Malmö University, 2024',
+                },
+            ],
+        },
         nonProfit: {
             label: 'Non-profit',
             title: 'Non-profit organisations',

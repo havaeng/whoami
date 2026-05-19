@@ -124,6 +124,30 @@ export const sv: TranslationDictionary = {
             label: 'Teknikstack',
             title: 'Teknikstack',
         },
+        links: {
+            label: 'Länkar',
+            title: 'Länkar',
+            items: [
+                {
+                    label: 'LinkedIn',
+                    url: 'https://www.linkedin.com/in/havaeng/',
+                    logo: '/linkedin.png',
+                    description: 'linkedin.com/in/havaeng',
+                },
+                {
+                    label: 'GitHub',
+                    url: 'https://github.com/havaeng',
+                    logo: '/github.png',
+                    description: 'github.com/havaeng',
+                },
+                {
+                    label: 'Kandidatuppsats',
+                    url: 'https://mau.diva-portal.org/smash/record.jsf?pid=diva2%3A1903916&dswid=-9987',
+                    logo: '/mau.png',
+                    description: 'Eco-driving-verktyg för lokförare — Malmö universitet, 2024',
+                },
+            ],
+        },
         nonProfit: {
             label: 'Ideellt arbete',
             title: 'Förtroendeuppdrag',

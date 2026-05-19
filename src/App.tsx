@@ -7,12 +7,13 @@ import {CareerSection} from './sections/CareerSection'
 import {EducationSection} from './sections/EducationSection'
 import {NonProfitSection} from './sections/NonProfitSection'
 import {TechStackSection} from './sections/TechStackSection'
+import {LinksSection} from './sections/LinksSection'
 import {ParticlesBackground} from './components/ParticlesBackground'
 import {Topbar} from './components/Topbar'
 
 const LANGUAGE_QUERY_PARAM = 'lang'
 const LANGUAGE_STORAGE_KEY = 'whoami.language'
-const SECTION_ORDER: SectionKey[] = ['about', 'career', 'education', 'nonProfit', 'techStack']
+const SECTION_ORDER: SectionKey[] = ['about', 'career', 'education', 'nonProfit', 'techStack', 'links']
 
 function getInitialLanguage(): Locale {
     const params = new URLSearchParams(window.location.search)
@@ -90,6 +91,7 @@ function App() {
             case 'education': return <EducationSection data={t.sections.education}/>
             case 'nonProfit': return <NonProfitSection data={t.sections.nonProfit}/>
             case 'techStack': return <TechStackSection data={t.sections.techStack}/>
+            case 'links':     return <LinksSection data={t.sections.links}/>
         }
     }
 

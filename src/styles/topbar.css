@@ -17,7 +17,7 @@
   opacity: 0;
 }
 
-.topbar nav ul {
+.topbar nav {
   position: absolute;
   left: 50%;
   transform: translateX(-50%);
@@ -28,7 +28,7 @@
   list-style: none;
   margin: 0;
   padding: 0;
-  opacity: 0;
+  gap: 0.125rem;
 }
 
 .topbar nav li {
@@ -76,4 +76,3 @@
   background: #fff;
   cursor: pointer;
 }
-

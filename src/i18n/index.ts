@@ -2,7 +2,7 @@ import { en } from './en'
 import { sv } from './sv'
 
 export type Locale = 'en' | 'sv'
-export type SectionKey = 'about' | 'career' | 'education' | 'nonProfit' | 'techStack'
+export type SectionKey = 'about' | 'career' | 'education' | 'nonProfit' | 'techStack' | 'links'
 
 export type AboutSection = {
   label: string
@@ -70,6 +70,19 @@ export type TechStackSection = {
   title: string
 }
 
+export type LinkItem = {
+  label: string
+  url: string
+  logo: string
+  description?: string
+}
+
+export type LinksSection = {
+  label: string
+  title: string
+  items: LinkItem[]
+}
+
 export type TranslationDictionary = {
   appTitle: string
   languageLabel: string
@@ -79,6 +92,7 @@ export type TranslationDictionary = {
     education: EducationSection
     nonProfit: VoluntarySection
     techStack: TechStackSection
+    links: LinksSection
   }
 }
 
