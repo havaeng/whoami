@@ -10,7 +10,7 @@
   height: 96px;
   border-radius: 12px;
   cursor: default;
-  opacity: 0; /* anime.js will reveal */
+  opacity: 0;
 }
 
 .tech-card-inner {

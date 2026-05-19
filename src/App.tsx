@@ -30,7 +30,6 @@ function App() {
 
     const t = translations[language]
 
-    // URL + localStorage sync
     useEffect(() => {
         window.localStorage.setItem(LANGUAGE_STORAGE_KEY, language)
         const params = new URLSearchParams(window.location.search)
@@ -51,7 +50,6 @@ function App() {
         return () => window.removeEventListener('popstate', onPopState)
     }, [])
 
-    // Floating particles
     useEffect(() => {
         animate('.particle', {
             translateX: () => Math.random() * 70 - 35,
@@ -65,14 +63,12 @@ function App() {
         })
     }, [])
 
-    // Topbar entrance on mount
     useEffect(() => {
         animate('.app-title', {opacity: [0, 1], translateY: [-16, 0], duration: 600, easing: 'easeOutCubic'})
         animate('.topbar nav li', {opacity: [0, 1], translateY: [-16, 0], delay: stagger(60, {start: 80}), duration: 500, easing: 'easeOutCubic'})
         animate('.language-picker', {opacity: [0, 1], translateY: [-16, 0], duration: 500, delay: 300, easing: 'easeOutCubic'})
     }, [])
 
-    // Content transition on section change
     useEffect(() => {
         if (!contentRef.current) return
         animate(contentRef.current, {opacity: [0, 1], translateY: [18, 0], duration: 420, easing: 'easeOutCubic'})
