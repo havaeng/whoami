@@ -82,6 +82,15 @@ export const en: TranslationDictionary = {
                         'Operational responsibility for traffic safety, punctuality and customer service',
                     ],
                 },
+                {
+                    employer: 'Local Act',
+                    role: 'Sales Associate',
+                    period: '2014',
+                    logo: '/local-act.jpg',
+                    items: [
+                        'Selling men\'s clothing and made-to-measure suits',
+                    ],
+                },
             ],
         },
         education: {

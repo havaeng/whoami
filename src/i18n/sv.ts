@@ -82,6 +82,15 @@ export const sv: TranslationDictionary = {
                         'Operativt ansvar för trafiksäkerhet, punktlighet och kundbemötande',
                     ],
                 },
+                {
+                    employer: 'Local Act',
+                    role: 'Säljare',
+                    period: '2014',
+                    logo: '/local-act.jpg',
+                    items: [
+                        'Försäljning av herrkläder samt made to measure-kostymer i butik på Nova Lund, Lund.',
+                    ],
+                },
             ],
         },
         education: {
