@@ -1,4 +1,4 @@
-import {NonProfitEntryCard} from '../components/NonProfitEntryCard'
+import {NonProfitCard} from '../components/NonProfitCard'
 import type {VoluntarySection as NonProfitSectionData} from '../i18n'
 
 interface NonProfitSectionProps {
@@ -11,7 +11,7 @@ export function NonProfitSection({data}: NonProfitSectionProps) {
             <h2>{data.title}</h2>
             <div className="career-entries">
                 {data.entries.map((entry) => (
-                    <NonProfitEntryCard
+                    <NonProfitCard
                         key={`${entry.organisation}-${entry.role}-${entry.period}`}
                         entry={entry}
                     />

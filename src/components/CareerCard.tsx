@@ -2,11 +2,11 @@ import {asset} from '../utils/asset'
 import {parseInlineLinks} from '../utils/parseInlineLinks'
 import type {CareerEntry} from '../i18n'
 
-interface CareerEntryCardProps {
+interface CareerCardProps {
     entry: CareerEntry
 }
 
-export function CareerEntryCard({entry}: CareerEntryCardProps) {
+export function CareerCard({entry}: CareerCardProps) {
     return (
         <div className="entry-card">
             <div className="entry-header">

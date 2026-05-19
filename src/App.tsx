@@ -7,13 +7,8 @@ import {CareerSection} from './sections/CareerSection'
 import {EducationSection} from './sections/EducationSection'
 import {NonProfitSection} from './sections/NonProfitSection'
 import {TechStackSection} from './sections/TechStackSection'
-
-const PARTICLES = Array.from({length: 28}, (_, i) => ({
-    id: i,
-    left: `${Math.random() * 100}%`,
-    top: `${Math.random() * 100}%`,
-    size: Math.random() * 5 + 3,
-}))
+import {ParticlesBackground} from './components/ParticlesBackground'
+import {Topbar} from './components/Topbar'
 
 const LANGUAGE_QUERY_PARAM = 'lang'
 const LANGUAGE_STORAGE_KEY = 'whoami.language'
@@ -104,41 +99,17 @@ function App() {
 
     return (
         <div className="app-shell">
-            <div className="particles-bg" aria-hidden="true">
-                {PARTICLES.map((p) => (
-                    <span key={p.id} className="particle" style={{left: p.left, top: p.top, width: p.size, height: p.size}}/>
-                ))}
-            </div>
-            <header className="topbar">
-                <span className="app-title">{t.appTitle}</span>
-                <nav aria-label="Sections">
-                    <ul>
-                        {SECTION_ORDER.map((key) => (
-                            <li key={key}>
-                                <button
-                                    type="button"
-                                    className={activeSection === key ? 'active' : ''}
-                                    onClick={() => setActiveSection(key)}
-                                >
-                                    {t.sections[key].label}
-                                </button>
-                            </li>
-                        ))}
-                    </ul>
-                </nav>
-                <div className="language-picker">
-                    <label htmlFor="language-select">{t.languageLabel}</label>
-                    <select
-                        id="language-select"
-                        value={language}
-                        onChange={(event) => setLanguage(event.target.value as Locale)}
-                    >
-                        <option value="en">English</option>
-                        <option value="sv">Svenska</option>
-                    </select>
-                </div>
-            </header>
-
+            <ParticlesBackground/>
+            <Topbar
+                appTitle={t.appTitle}
+                sections={t.sections}
+                sectionOrder={SECTION_ORDER}
+                activeSection={activeSection}
+                onSectionChange={setActiveSection}
+                language={language}
+                languageLabel={t.languageLabel}
+                onLanguageChange={setLanguage}
+            />
             <main className="content" ref={contentRef}>
                 {renderContent()}
             </main>

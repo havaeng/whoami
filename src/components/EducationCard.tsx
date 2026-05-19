@@ -18,11 +18,11 @@ function renderItem(item: EducationItem, index: number) {
     )
 }
 
-interface EducationEntryCardProps {
+interface EducationCardProps {
     entry: EducationEntry
 }
 
-export function EducationEntryCard({entry}: EducationEntryCardProps) {
+export function EducationCard({entry}: EducationCardProps) {
     return (
         <div className="entry-card">
             <div className="entry-header">

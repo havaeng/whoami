@@ -2,11 +2,11 @@ import {asset} from '../utils/asset'
 import {parseInlineLinks} from '../utils/parseInlineLinks'
 import type {VoluntaryEntry} from '../i18n'
 
-interface NonProfitEntryCardProps {
+interface NonProfitCardProps {
     entry: VoluntaryEntry
 }
 
-export function NonProfitEntryCard({entry}: NonProfitEntryCardProps) {
+export function NonProfitCard({entry}: NonProfitCardProps) {
     return (
         <div className="entry-card">
             <div className="entry-header">

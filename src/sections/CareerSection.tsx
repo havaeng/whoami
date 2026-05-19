@@ -1,4 +1,4 @@
-import {CareerEntryCard} from '../components/CareerEntryCard'
+import {CareerCard} from '../components/CareerCard'
 import type {CareerSection as CareerSectionData} from '../i18n'
 
 interface CareerSectionProps {
@@ -11,7 +11,7 @@ export function CareerSection({data}: CareerSectionProps) {
             <h2>{data.title}</h2>
             <div className="career-entries">
                 {data.entries.map((entry) => (
-                    <CareerEntryCard key={`${entry.employer}-${entry.role}`} entry={entry}/>
+                    <CareerCard key={`${entry.employer}-${entry.role}`} entry={entry}/>
                 ))}
             </div>
         </>

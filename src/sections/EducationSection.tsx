@@ -1,4 +1,4 @@
-import {EducationEntryCard} from '../components/EducationEntryCard'
+import {EducationCard} from '../components/EducationCard'
 import type {EducationSection as EducationSectionData} from '../i18n'
 
 interface EducationSectionProps {
@@ -11,7 +11,7 @@ export function EducationSection({data}: EducationSectionProps) {
             <h2>{data.title}</h2>
             <div className="career-entries">
                 {data.entries.map((entry) => (
-                    <EducationEntryCard key={`${entry.institution}-${entry.programme}`} entry={entry}/>
+                    <EducationCard key={`${entry.institution}-${entry.programme}`} entry={entry}/>
                 ))}
             </div>
         </>
