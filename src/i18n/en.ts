@@ -27,8 +27,8 @@ export const en: TranslationDictionary = {
                     period: 'June 2024 – Present',
                     logo: '/sj2.png',
                     items: [
-                        'Backend development in Java and Kotlin/Spring within a DevOps-oriented team',
-                        'Product development and maintenance of SJ AB\'s digital onboard tools for train crew (Team Monsoon)',
+                        'Backend development in Kotlin server-side (mainly) as well as Java, within a DevOps-oriented team (\"You build it, you run it\")',
+                        'Product development and maintenance of SJ AB\'s digital operational tools for onboard staff (Team Monsoon)',
                         'Scrum Master responsible for coaching the team in ceremonies, requirement management, and team processes',
                         'CI/CD work and cloud operations through IaC (Terraform) in Azure environment',
                         'Agile delivery in enterprise environments',
@@ -41,12 +41,12 @@ export const en: TranslationDictionary = {
                     period: 'Jan. 2026 – Present',
                     logo: '/fm.png',
                     items: [
-                        'Deputy commander (ensign) of The Home Guard Band of Stockholm',
+                        'Deputy commander (ensign) of The Home Guard Band of Stockholm — a military music unit serving state ceremonies, the Changing of the Guards at the Royal Palace, and regimental functions',
                         'Staff management for personnel in the unit',
                         'Planning, coordination and execution of rehearsals and musical engagements',
                         'Participation in operational planning, budget documentation and resource prioritisation',
                         'Support to the commander in strategic decisions and long-term development of the band',
-                        'Service 10 days a year',
+                        'Service 10 days a year, distributed across rehearsal, training and musical missions',
                     ],
                 },
                 {
@@ -118,11 +118,13 @@ export const en: TranslationDictionary = {
                     period: '2015 – 2016',
                     logo: '/trv5.png',
                     items: [
-                        { text: 'Vocational internships (work-based learning):', items: [
-                            'SJ AB (Malmö)',
-                            'Hector Rail (Malmö)',
-                            'Transdev Sverige AB – Öresundståg (Malmö)',
-                        ]},
+                        {
+                            text: 'Vocational internships (work-based learning):', items: [
+                                'SJ AB (Malmö)',
+                                'Hector Rail (Malmö)',
+                                'Transdev Sverige AB – Öresundståg (Malmö)',
+                            ]
+                        },
                     ],
                 },
             ],

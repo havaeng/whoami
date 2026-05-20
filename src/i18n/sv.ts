@@ -27,7 +27,7 @@ export const sv: TranslationDictionary = {
                     period: 'Juni 2024 – nuvarande',
                     logo: '/sj2.png',
                     items: [
-                        'Backendutveckling i Java och Kotlin/Spring inom DevOps-orienterat team',
+                        'Backendutveckling, främst i Kotlin (server-side), men även Java, inom DevOps-orienterat team (\"You build it, you run it\")',
                         'Produktutveckling och förvaltning av SJ:s digitala ombordverktyg för produktionspersonal (Team Monsoon)',
                         'Scrum Master med ansvar för att coacha teamet i ceremonier, kravhantering och team-processer',
                         'CI/CD-arbete och förvaltning av cloud-infra genom IaC (Terraform) i Azure-miljö',
@@ -41,12 +41,13 @@ export const sv: TranslationDictionary = {
                     period: 'Jan. 2026 – nuvarande',
                     logo: '/fm.png',
                     items: [
-                        'Ställföreträdande chef för musikkåren vid 29. hemvärnsbataljonen, Södertörnsgruppen, Militärregion Mitt',
+                        'Ställföreträdande chef för musikkåren vid 29. hemvärnsbataljonen, Södertörnsgruppen, Militärregion Mitt - \"Hemvärnets musikkår Stockholm\"',
+                        'Musikkåren är ett krigsförband som i normalläge, vid säkerhetspolitisk kris och under väpnat angrepp understödjer andra förbands själavårds- och personalvårdsfunktioner samt medverkar vid förbandsceremonier, högtidligheter, statsceremonier och högvakt vid Kungl. Slottet i Stockholm',
                         'Personalansvar för anställda i förbandet',
                         'Planering, samordning och genomförande av repetitioner och musikinsatser',
                         'Verksamhetsplanering, budgetunderlag och resursprioritering',
                         'Stöd till chef i strategiska beslut och utveckling av musikkårens långsiktiga verksamhet',
-                        'Tjänstgöring 10 dagar per år',
+                        'Tjänstgöring 10 dygn per år, fördelat på repetitioner, övningar, utbildningar och musikinsatser',
                     ],
                 },
                 {
