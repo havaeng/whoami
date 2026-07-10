@@ -7,13 +7,13 @@ export const sv: TranslationDictionary = {
         about: {
             label: 'Om mig',
             title: 'Om mig',
-            bio: 'Tidigare lokförare och sedermera systemutvecklare. Arbetar för närvarande på SJ AB i ett DevOps-inriktat team. Kör fortfarande tåg då och då. Född 1994, verksam i Stockholm. \n' +
+            bio: 'Tidigare lokförare och sedermera systemutvecklare. Arbetar för närvarande som software engineer (backend) på SJ AB. Kör fortfarande tåg då och då. Född 1994, verksam i Stockholm. \n' +
                 '\n' +
                 'Jag har ett djupt och starkt intresse för klassisk musik och tillbringar en stor del av min fritid med klassisk musik som eufonist och trombonist.\n' +
                 '\n' +
                 'Ställföreträdande chef för Hemvärnets Musikkår Stockholm.\n' +
                 '\n' +
-                'Jag har alltid haft ett intresse för ideellt arbete, och sedan 2026 befinner jag mig – för första gången sedan 2012 – i en situation helt utan engagemang i någon ideell organisation. Jag har haft roller som sekreterare, kassör och vice ordförande – mestadels i musikrelaterade föreningar som blåsorkestrar och brassband.',
+                'Jag har alltid haft ett intresse för ideellt arbete, och sedan 2026 befinner jag mig – för första gången sedan 2012 – i en situation helt utan engagemang i någon ideell organisation. Jag har haft roller som sekreterare, kassör och vice ordförande – mestadels i musikrelaterade föreningar som blåsorkestrar och brassband, men även en BRF.',
             portraitAlt: 'Porträttfoto',
             contactLabel: 'Hör av dig på LinkedIn',
         },
@@ -27,7 +27,7 @@ export const sv: TranslationDictionary = {
                     period: 'Juni 2024 – nuvarande',
                     logo: '/sj2.png',
                     items: [
-                        'Backendutveckling, främst i Kotlin (server-side), men även Java, inom DevOps-orienterat team (\"You build it, you run it\")',
+                        'Backendutveckling, främst i Kotlin (server-side), men även Java',
                         'Produktutveckling och förvaltning av SJ:s digitala ombordverktyg för produktionspersonal (Team Monsoon)',
                         'Scrum Master med ansvar för att coacha teamet i ceremonier, kravhantering och team-processer',
                         'CI/CD-arbete och förvaltning av cloud-infra genom IaC (Terraform) i Azure-miljö',

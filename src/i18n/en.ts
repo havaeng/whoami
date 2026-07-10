@@ -7,7 +7,7 @@ export const en: TranslationDictionary = {
         about: {
             label: 'About me',
             title: 'About me',
-            bio: 'Train driver turned software engineer, currently working at SJ AB in a DevOps-oriented team. Still driving trains occasionally. Born in 1994, based in Stockholm.\n' +
+            bio: 'Train driver turned software engineer, currently working at SJ AB as backend developer. Still driving trains occasionally. Born in 1994, based in Stockholm.\n' +
                 '\n' +
                 'I have a deep and strong interest in classical music and spend a considerable part of my free time with classical music as a trombonist and euphonium player. \n' +
                 '\n' +
@@ -27,7 +27,7 @@ export const en: TranslationDictionary = {
                     period: 'June 2024 – Present',
                     logo: '/sj2.png',
                     items: [
-                        'Backend development in Kotlin server-side (mainly) as well as Java, within a DevOps-oriented team (\"You build it, you run it\")',
+                        'Backend development in Kotlin server-side (mainly) as well as Java',
                         'Product development and maintenance of SJ AB\'s digital operational tools for onboard staff (Team Monsoon)',
                         'Scrum Master responsible for coaching the team in ceremonies, requirement management, and team processes',
                         'CI/CD work and cloud operations through IaC (Terraform) in Azure environment',
