@@ -144,6 +144,12 @@ export const en: TranslationDictionary = {
                     description: 'linkedin.com/in/havaeng',
                 },
                 {
+                    label: 'Medalj.com',
+                    url: 'https://www.medalj.com/',
+                    logo: '/medalj.png',
+                    description: 'Community/wiki for Swedish phaleristics, awards, and medals.',
+                },
+                {
                     label: 'GitHub',
                     url: 'https://github.com/havaeng',
                     logo: '/github.png',
