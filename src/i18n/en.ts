@@ -87,7 +87,29 @@ export const en: TranslationDictionary = {
                             period: '2011 – 2026',
                             items: [
                                 'Instruments: trombone, euphonium, bells',
-                                'Service 8 days a year, distributed across rehearsals, exercises, training and musical engagements',
+                                'Service 8 days a year, distributed across rehearsals, exercises and musical engagements',
+                                {
+                                    text: 'In service',
+                                    items: [
+                                        {text: 'The Home Guard Band of Stockholm', period: '2025–present'},
+                                        {text: 'The Home Guard Band of Blekinge', period: '2016–2017'},
+                                        {text: 'The Home Guard Band of Lund', period: '2015–2016, 2017–2025'},
+                                        {text: 'The Home Guard Band of Göteborg', period: '2014–2015'},
+                                        {text: 'The Home Guard Band of Eslöv', period: '2011–2014'},
+                                    ],
+                                },
+                                {
+                                    text: 'Substitute assignments',
+                                    items: [
+                                        'The Home Guard Band of Borås',
+                                        'The Home Guard Band of Halland',
+                                        'The Home Guard Band of Helsingborg',
+                                        'The Home Guard Band of Jönköping/Huskvarna',
+                                        'The Home Guard Band of Kristianstad',
+                                        'The Home Guard Band of Militärregion Väst',
+                                        'The Home Guard Band of Ystad',
+                                    ],
+                                },
                             ],
                         },
                     ],
