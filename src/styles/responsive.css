@@ -135,6 +135,16 @@
   .role-heading .role-chevron {
     margin-top: 0.4rem;
   }
+
+  .role-heading.has-role-logo {
+    grid-template-columns: minmax(0, 1fr) 12px;
+  }
+
+  .role-heading.has-role-logo .entry-date-pills {
+    grid-column: 1;
+    grid-row: 2;
+    justify-self: end;
+  }
 }
 
 /* ── Tech stack ──────────────────────────────────────── */

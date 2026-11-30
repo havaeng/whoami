@@ -1,4 +1,7 @@
 import type {TranslationDictionary} from './index'
+import skhvLogo from '../assets/skhv.jpeg'
+import militaryMusicLogo from '../assets/fomus.webp'
+import dragoonBandLogo from '../assets/ldk.jpeg'
 
 export const sv: TranslationDictionary = {
     appTitle: 'Anthon Haväng',
@@ -71,6 +74,7 @@ export const sv: TranslationDictionary = {
                     roles: [
                         {
                             role: 'Ställföreträdande chef',
+                            logo: skhvLogo,
                             period: 'Jan. 2026 – nuvarande',
                             current: true,
                             items: [
@@ -84,7 +88,15 @@ export const sv: TranslationDictionary = {
                             ],
                         },
                         {
+                            role: 'Militärmusiker (vikariat)',
+                            logo: militaryMusicLogo,
+                            items: [
+                                {text: 'Livgardets dragonmusikkår', logo: dragoonBandLogo},
+                            ],
+                        },
+                        {
                             role: 'Hemvärnsmusiker',
+                            logo: skhvLogo,
                             period: '2011 – 2026',
                             items: [
                                 {

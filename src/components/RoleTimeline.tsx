@@ -3,6 +3,15 @@ import type {EntryListItem, RoleEntry} from '../i18n'
 import {EntryDatePills} from './EntryDatePills'
 import {EntryList} from './EntryList'
 
+function RoleTitle({role}: {role: RoleEntry}) {
+    return (
+        <span className="role-title">
+            {role.logo && <img src={role.logo} alt="" className="role-logo"/>}
+            <span className="entry-sub">{role.role}</span>
+        </span>
+    )
+}
+
 function RoleDetails({role, items}: {role: RoleEntry; items: EntryListItem[]}) {
     const detailsRef = useRef<HTMLDetailsElement>(null)
     const animationRef = useRef<{animation: Animation; opening: boolean} | null>(null)
@@ -43,8 +52,8 @@ function RoleDetails({role, items}: {role: RoleEntry; items: EntryListItem[]}) {
 
     return (
         <details className="role-panel" ref={detailsRef}>
-            <summary className="role-heading" onClick={toggleRole}>
-                <span className="entry-sub">{role.role}</span>
+            <summary className={role.logo ? 'role-heading has-role-logo' : 'role-heading'} onClick={toggleRole}>
+                <RoleTitle role={role}/>
                 {role.period && <EntryDatePills period={role.period}/>}
                 <span className="role-chevron" aria-hidden="true"/>
             </summary>
@@ -66,8 +75,8 @@ export function RoleTimeline({roles}: {roles: RoleEntry[]}) {
                     {role.items?.length ? (
                         <RoleDetails role={role} items={role.items}/>
                     ) : (
-                        <div className="role-panel role-heading">
-                            <h4 className="entry-sub">{role.role}</h4>
+                        <div className={role.logo ? 'role-panel role-heading has-role-logo' : 'role-panel role-heading'}>
+                            <RoleTitle role={role}/>
                             {role.period && <EntryDatePills period={role.period}/>}
                         </div>
                     )}

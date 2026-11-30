@@ -66,15 +66,29 @@
   margin-left: auto;
 }
 
-.entry-list-dated-item {
+.entry-list-item-content {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
-  align-items: baseline;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
   column-gap: 0.75rem;
 }
 
-.entry-list-dated-item > span:first-child {
+.entry-list-item-content:has(> .entry-date-pills.is-stacked) {
+  align-items: start;
+}
+
+.entry-list-item-content > span:first-of-type {
   overflow-wrap: anywhere;
+}
+
+.entry-list-logo {
+  width: 32px;
+  height: 32px;
+  object-fit: contain;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+  background: #fff;
+  padding: 2px;
 }
 
 .entry-date-pills {
@@ -209,6 +223,24 @@ summary.role-heading:focus-visible {
 
 .role-heading .entry-sub {
   margin: 0;
+}
+
+.role-title {
+  display: flex;
+  align-items: center;
+  min-width: 0;
+  gap: 0.75rem;
+}
+
+.role-logo {
+  width: 38px;
+  height: 38px;
+  flex-shrink: 0;
+  object-fit: contain;
+  border: 1px solid #e5e7eb;
+  border-radius: 7px;
+  background: #fff;
+  padding: 3px;
 }
 
 .role-chevron {
