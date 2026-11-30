@@ -18,12 +18,21 @@ export type ListSection = {
   items: string[]
 }
 
-type EntryListSubItem = string | {text: string; period: string | string[]}
+type EntryListDetail = {
+  text: string
+  period?: string | string[]
+  logo?: string
+}
 
-export type EntryListItem = string | {text: string; items: EntryListSubItem[]}
+type EntryListGroup = EntryListDetail & {
+  items: (string | EntryListDetail)[]
+}
+
+export type EntryListItem = string | EntryListDetail | EntryListGroup
 
 export type RoleEntry = {
   role: string
+  logo?: string
   period?: string
   current?: boolean
   items?: EntryListItem[]
