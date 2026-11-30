@@ -11,10 +11,7 @@ export function NonProfitSection({data}: NonProfitSectionProps) {
             <h2>{data.title}</h2>
             <div className="career-entries">
                 {data.entries.map((entry) => (
-                    <NonProfitCard
-                        key={`${entry.organisation}-${entry.role}-${entry.period}`}
-                        entry={entry}
-                    />
+                    <NonProfitCard key={entry.organisation} entry={entry}/>
                 ))}
             </div>
         </>
