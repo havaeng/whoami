@@ -86,14 +86,17 @@ export const en: TranslationDictionary = {
                             role: 'Home guard musician',
                             period: '2011 – 2026',
                             items: [
-                                'Instruments: trombone, euphonium, bells',
+                                {
+                                    text: 'Instruments',
+                                    items: ['Trombone', 'Euphonium', 'Bells'],
+                                },
                                 'Service 8 days a year, distributed across rehearsals, exercises and musical engagements',
                                 {
                                     text: 'In service',
                                     items: [
                                         {text: 'The Home Guard Band of Stockholm', period: '2025–present'},
                                         {text: 'The Home Guard Band of Blekinge', period: '2016–2017'},
-                                        {text: 'The Home Guard Band of Lund', period: '2015–2016, 2017–2025'},
+                                        {text: 'The Home Guard Band of Lund', period: ['2015–2016', '2017–2025']},
                                         {text: 'The Home Guard Band of Göteborg', period: '2014–2015'},
                                         {text: 'The Home Guard Band of Eslöv', period: '2011–2014'},
                                     ],
@@ -292,6 +295,10 @@ export const en: TranslationDictionary = {
                             items: [
                                 'Vice Chairman'
                             ],
+                        },
+                        {
+                            role: 'Founder',
+                            period: '2014',
                         },
                     ],
                 },

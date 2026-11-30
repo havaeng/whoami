@@ -1,5 +1,6 @@
 import {asset} from '../utils/asset'
 import type {EducationEntry} from '../i18n'
+import {EntryDatePills} from './EntryDatePills'
 import {EntryList} from './EntryList'
 
 interface EducationCardProps {
@@ -17,7 +18,7 @@ export function EducationCard({entry}: EducationCardProps) {
                     <span className="entry-degree">{entry.degree}</span>
                 </div>
                 <div className="entry-right">
-                    <span className="entry-period">{entry.period}</span>
+                    <EntryDatePills period={entry.period}/>
                     <span className="entry-credits">{entry.credits}</span>
                 </div>
             </div>

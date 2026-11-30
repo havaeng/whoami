@@ -87,14 +87,17 @@ export const sv: TranslationDictionary = {
                             role: 'Hemvärnsmusiker',
                             period: '2011 – 2026',
                             items: [
-                                'Instrument: trombon, eufonium, lyra',
+                                {
+                                    text: 'Instrument',
+                                    items: ['Trombon', 'Eufonium', 'Lyra'],
+                                },
                                 'Tjänstgöring 8 dygn per år, fördelat på repetitioner, övningar och musikinsatser',
                                 {
                                     text: 'Inskriven',
                                     items: [
                                         {text: 'Hemvärnets musikkår Stockholm', period: '2025–nuvarande'},
                                         {text: 'Hemvärnets musikkår Blekinge', period: '2016–2017'},
-                                        {text: 'Hemvärnets musikkår Lund', period: '2015–2016, 2017–2025'},
+                                        {text: 'Hemvärnets musikkår Lund', period: ['2015–2016', '2017–2025']},
                                         {text: 'Hemvärnets musikkår Göteborg', period: '2014–2015'},
                                         {text: 'Hemvärnets musikkår Eslöv', period: '2011–2014'},
                                     ],
@@ -293,6 +296,10 @@ export const sv: TranslationDictionary = {
                             items: [
                                 'Vice ordförande'
                             ],
+                        },
+                        {
+                            role: 'Grundare',
+                            period: '2014',
                         },
                     ],
                 },
