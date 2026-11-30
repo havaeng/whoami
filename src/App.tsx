@@ -72,13 +72,15 @@ function App() {
     }, [])
 
     useEffect(() => {
-        if (!contentRef.current) return
-        animate(contentRef.current, {opacity: [0, 1], translateY: [18, 0], duration: 420, easing: 'easeOutCubic'})
+        const content = contentRef.current
+        if (!content) return
+        animate(content, {opacity: [0, 1], translateY: [18, 0], duration: 420, easing: 'easeOutCubic'})
         if (activeSection === 'about') {
             animate('.portrait', {opacity: [0, 1], scale: [0.94, 1], duration: 700, delay: 80, easing: 'easeOutCubic'})
             animate('.about-text', {opacity: [0, 1], translateY: [20, 0], duration: 500, delay: 180, easing: 'easeOutCubic'})
         } else {
-            animate('.content-list li, .entry-card, .tech-card', {
+            const targets = content.querySelectorAll('.entry-card, .tech-card, .content-list:not(.role-content) li')
+            animate(targets, {
                 opacity: [0, 1], translateX: [-16, 0],
                 delay: stagger(70, {start: 120}), duration: 400, easing: 'easeOutCubic',
             })

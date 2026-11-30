@@ -104,11 +104,15 @@
   .entry-right {
     grid-column: 2;
     grid-row: 2;
-    align-items: flex-start;
+    align-items: center;
     margin-left: 0;
     flex-direction: row;
     flex-wrap: wrap;
     gap: 0.25rem 0.5rem;
+  }
+
+  .entry-right .entry-date-pills {
+    margin-left: 0;
   }
 
   .entry-logo-placeholder {
@@ -118,23 +122,18 @@
     margin-top: 2px;
   }
 
-  .career-role-summary {
-    grid-template-columns: minmax(0, 1fr) 12px;
-    gap: 0.35rem 0.75rem;
+  .role-heading {
+    grid-template-columns: minmax(0, 1fr) fit-content(52%) 12px;
+    align-items: start;
+    gap: 0.45rem;
   }
 
-  .career-role-summary .entry-period {
-    grid-column: 1;
-    white-space: normal;
+  .role-heading .entry-sub {
+    overflow-wrap: anywhere;
   }
 
-  .career-role-summary:has(.entry-period) .career-role-chevron {
-    grid-row: 1 / 3;
-  }
-
-  .non-profit-role-heading {
-    flex-direction: column;
-    align-items: flex-start;
+  .role-heading .role-chevron {
+    margin-top: 0.4rem;
   }
 }
 

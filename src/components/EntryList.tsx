@@ -1,5 +1,6 @@
 import {parseInlineLinks} from '../utils/parseInlineLinks'
 import type {EntryListItem} from '../i18n'
+import {EntryDatePills} from './EntryDatePills'
 
 export function EntryList({items, className = 'content-list'}: {items: EntryListItem[]; className?: string}) {
     return (
@@ -15,7 +16,7 @@ export function EntryList({items, className = 'content-list'}: {items: EntryList
                                 {typeof sub === 'string' ? parseInlineLinks(sub) : (
                                     <div className="entry-list-dated-item">
                                         <span>{parseInlineLinks(sub.text)}</span>
-                                        <span className="entry-period">{sub.period}</span>
+                                        <EntryDatePills period={sub.period}/>
                                     </div>
                                 )}
                             </li>

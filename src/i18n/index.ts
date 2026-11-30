@@ -18,21 +18,21 @@ export type ListSection = {
   items: string[]
 }
 
-type EntryListSubItem = string | {text: string; period: string}
+type EntryListSubItem = string | {text: string; period: string | string[]}
 
 export type EntryListItem = string | {text: string; items: EntryListSubItem[]}
 
-export type CareerRole = {
+export type RoleEntry = {
   role: string
   period?: string
   current?: boolean
-  items: EntryListItem[]
+  items?: EntryListItem[]
 }
 
 export type CareerEmployer = {
   employer: string
   logo: string
-  roles: CareerRole[]
+  roles: RoleEntry[]
 }
 
 export type CareerSection = {
@@ -57,16 +57,10 @@ export type EducationSection = {
   entries: EducationEntry[]
 }
 
-export type VoluntaryRole = {
-  role: string
-  period: string
-  items?: string[]
-}
-
 export type VoluntaryOrganisation = {
   organisation: string
   logo: string
-  roles: VoluntaryRole[]
+  roles: RoleEntry[]
 }
 
 export type VoluntarySection = {
