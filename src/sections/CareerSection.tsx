@@ -11,7 +11,7 @@ export function CareerSection({data}: CareerSectionProps) {
             <h2>{data.title}</h2>
             <div className="career-entries">
                 {data.entries.map((entry) => (
-                    <CareerCard key={`${entry.employer}-${entry.role}`} entry={entry}/>
+                    <CareerCard key={entry.employer} entry={entry}/>
                 ))}
             </div>
         </>

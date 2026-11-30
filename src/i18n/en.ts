@@ -23,73 +23,98 @@ export const en: TranslationDictionary = {
             entries: [
                 {
                     employer: 'SJ AB',
-                    role: 'Software Engineer',
-                    period: 'June 2024 – Present',
                     logo: '/sj2.png',
-                    items: [
-                        'Backend development in Kotlin server-side (mainly) as well as Java',
-                        'Product development and maintenance of SJ AB\'s digital operational tools for onboard staff (Team Monsoon)',
-                        'Scrum Master responsible for coaching the team in ceremonies, requirement management, and team processes',
-                        'CI/CD work and cloud operations through IaC (Terraform) in Azure environment',
-                        'Agile delivery in enterprise environments',
-                        'Ambassador (one of 20 across all of SJ AB) in "Framtidståget", an initiative for developing SJ AB\'s corporate culture',
+                    roles: [
+                        {
+                            role: 'Software Engineer',
+                            period: 'June 2024 – Present',
+                            current: true,
+                            items: [
+                                'Backend development in Kotlin server-side (mainly) as well as Java',
+                                'Product development and maintenance of SJ AB\'s digital operational tools for onboard staff (Team Monsoon)',
+                                'Scrum Master (2025–2026), responsible for coaching the team in ceremonies, requirement management, and team processes',
+                                'CI/CD work and cloud operations through IaC (Terraform) in Azure environment',
+                                'Agile delivery in enterprise environments',
+                                'Ambassador (one of 20 across all of SJ AB) in "Framtidståget", an initiative for developing SJ AB\'s corporate culture',
+                            ],
+                        },
+                        {
+                            role: 'Train Driver (part time)',
+                            period: '2021 – Present',
+                            current: true,
+                            items: [
+                                'Serving once a month to maintain Swedish train driver\'s licence',
+                            ],
+                        },
+                        {
+                            role: 'Software Engineer Intern',
+                            period: 'Sept. 2022 – Jan. 2023',
+                            items: [
+                                'Four month internship in Team Monsoon as part of a course in the bachelor\'s programme',
+                                'Contributed significantly to efficient onboarding upon subsequent employment (2024)',
+                            ],
+                        },
+                        {
+                            role: 'Train Driver (full time)',
+                            period: 'Aug. 2018 – 2021',
+                            items: [
+                                'Operating X2, X2C (upgraded X2) and X55, stationed first in Malmö and now Stockholm',
+                                'Traffic across almost all of Sweden as well as Denmark (Copenhagen, Kastrup, etc.)',
+                                'Operational responsibility for traffic safety, punctuality and customer service',
+                            ],
+                        },
                     ],
                 },
                 {
                     employer: 'Swedish Armed Forces',
-                    role: 'Deputy Commander',
-                    period: 'Jan. 2026 – Present',
                     logo: '/fm.png',
-                    items: [
-                        'Deputy commander (ensign) of The Home Guard Band of Stockholm — a military music unit serving state ceremonies, the Changing of the Guards at the Royal Palace, and regimental functions',
-                        'Staff management for personnel in the unit',
-                        'Planning, coordination and execution of rehearsals and musical engagements',
-                        'Participation in operational planning, budget documentation and resource prioritisation',
-                        'Support to the commander in strategic decisions and long-term development of the band',
-                        'Service 10 days a year, distributed across rehearsal, training and musical missions',
-                    ],
-                },
-                {
-                    employer: 'SJ AB',
-                    role: 'Train Driver',
-                    period: 'Aug. 2018 – Present',
-                    logo: '/sj2.png',
-                    items: [
-                        'Serving once a month to maintain Swedish train driver\'s licence',
-                        'Operating X2, X2C (upgraded X2) and X55, stationed first in Malmö and now Stockholm',
-                        'Traffic across almost all of Sweden as well as Denmark (Copenhagen, Kastrup, etc.)',
-                        'Operational responsibility for traffic safety, punctuality and customer service',
-                    ],
-                },
-                {
-                    employer: 'SJ AB',
-                    role: 'Software Engineer Intern',
-                    period: 'Sept. 2022 – Jan. 2023',
-                    logo: '/sj2.png',
-                    items: [
-                        'Four month internship in Team Monsoon as part of a course in the bachelor\'s programme',
-                        'Contributed significantly to efficient onboarding upon subsequent employment (2024)',
+                    roles: [
+                        {
+                            role: 'Deputy Commander',
+                            period: 'Jan. 2026 – Present',
+                            current: true,
+                            items: [
+                                'Deputy commander (ensign) of The Home Guard Band of Stockholm — a military music unit serving state ceremonies, the Changing of the Guards at the Royal Palace, and regimental functions',
+                                'Staff management for personnel in the unit',
+                                'Planning, coordination and execution of rehearsals and musical engagements',
+                                'Participation in operational planning, budget documentation and resource prioritisation',
+                                'Support to the commander in strategic decisions and long-term development of the band',
+                                'Service 10 days a year, distributed across rehearsal, training and musical missions',
+                            ],
+                        },
+                        {
+                            role: 'Home guard musician',
+                            period: '2011 – 2026',
+                            items: [
+                                'Instruments: trombone, euphonium, bells',
+                                'Service 8 days a year, distributed across rehearsals, exercises, training and musical engagements',
+                            ],
+                        },
                     ],
                 },
                 {
                     employer: 'Transdev Sverige AB',
-                    role: 'Train Driver',
-                    period: 'June 2016 – Aug. 2018',
                     logo: '/transdev.jpg',
-                    items: [
-                        'Operating X31 within the Öresund train traffic',
-                        'Drove all routes, including Denmark (Copenhagen, Helsingør, etc.)',
-                        'Operational responsibility for traffic safety, punctuality and customer service',
-                    ],
+                    roles: [{
+                        role: 'Train Driver',
+                        period: 'June 2016 – Aug. 2018',
+                        items: [
+                            'Operating X31 within the Öresund train traffic',
+                            'Drove all routes, including Denmark (Copenhagen, Helsingør, etc.)',
+                            'Operational responsibility for traffic safety, punctuality and customer service',
+                        ],
+                    }],
                 },
                 {
                     employer: 'Local Act',
-                    role: 'Sales Associate',
-                    period: '2014',
                     logo: '/local-act.jpg',
-                    items: [
-                        'Selling men\'s clothing and made-to-measure suits',
-                    ],
+                    roles: [{
+                        role: 'Sales Associate',
+                        period: '2014',
+                        items: [
+                            'Selling men\'s clothing and made-to-measure suits',
+                        ],
+                    }],
                 },
             ],
         },
@@ -169,104 +194,130 @@ export const en: TranslationDictionary = {
             entries: [
                 {
                     organisation: 'Swedish Military Music Society',
-                    role: 'Board Member',
-                    period: '2016 – 2026',
                     logo: '/mms.png',
-                    items: [
-                        'Webmaster 2025 - 2026',
-                        'Medal and award manager 2018 - 2024',
-                        'Social media manager 2016 - 2018 '
-                    ]
+                    roles: [
+                        {
+                            role: 'Board Member',
+                            period: '2016 – 2026',
+                            items: [
+                                'Webmaster 2025 - 2026',
+                                'Medal and award manager 2018 - 2024',
+                                'Social media manager 2016 - 2018 '
+                            ],
+                        },
+                    ],
                 },
                 {
                     organisation: 'BRF Bergsspånet',
-                    role: 'Board member',
-                    period: '2023 – 2025',
                     logo: '/brf.jpg',
-                    items: [
-                        'Secretary'
-                    ]
+                    roles: [
+                        {
+                            role: 'Board member',
+                            period: '2023 – 2025',
+                            items: [
+                                'Secretary'
+                            ],
+                        },
+                    ],
                 },
                 {
                     organisation: 'Seko Klubb SJ Syd',
-                    role: 'Auditor',
-                    period: '2021 – 2022',
                     logo: '/seko.png',
-                    items: [
-                        'Auditor',
-                    ]
-                },
-                {
-                    organisation: 'Seko Klubb SJ Syd',
-                    role: 'Board Member',
-                    period: '2019 – 2021',
-                    logo: '/seko.png',
-                    items: [
-                        'Treasurer'
-                    ]
+                    roles: [
+                        {
+                            role: 'Auditor',
+                            period: '2021 – 2022',
+                            items: [
+                                'Auditor',
+                            ],
+                        },
+                        {
+                            role: 'Board Member',
+                            period: '2019 – 2021',
+                            items: [
+                                'Treasurer'
+                            ],
+                        },
+                    ],
                 },
                 {
                     organisation: 'The Home Guard Band of Lund',
-                    role: 'Treasurer',
-                    period: '2019 – 2020',
                     logo: '/hvmus.png',
-                    items: [
-                        'Treasurer'
-                    ]
+                    roles: [
+                        {
+                            role: 'Treasurer',
+                            period: '2019 – 2020',
+                            items: [
+                                'Treasurer'
+                            ],
+                        },
+                    ],
                 },
                 {
                     organisation: 'Göta Brass Band',
-                    role: 'Board Member',
-                    period: '2016 - 2017',
                     logo: '/gota.png',
-                    items: [
-                        'Secretary'
-                    ]
-                },
-                {
-                    organisation: 'Göta Brass Band',
-                    role: 'Board Member',
-                    period: '2014 – 2016',
-                    logo: '/gota.png',
-                    items: [
-                        'Vice Chairman'
-                    ]
+                    roles: [
+                        {
+                            role: 'Board Member',
+                            period: '2016 - 2017',
+                            items: [
+                                'Secretary'
+                            ],
+                        },
+                        {
+                            role: 'Board Member',
+                            period: '2014 – 2016',
+                            items: [
+                                'Vice Chairman'
+                            ],
+                        },
+                    ],
                 },
                 {
                     organisation: 'Royal Swedish Cadet Band',
-                    role: 'Board Member',
-                    period: '2014 – 2016',
                     logo: '/muk.png',
-                    items: [
-                        'Drum major',
-                        'Instructor'
-                    ]
-                },
-                {
-                    organisation: 'Royal Swedish Cadet Band',
-                    role: 'Alternate Member',
-                    period: '2013 – 2014',
-                    logo: '/muk.png'
+                    roles: [
+                        {
+                            role: 'Board Member',
+                            period: '2014 – 2016',
+                            items: [
+                                'Drum major',
+                                'Instructor'
+                            ],
+                        },
+                        {
+                            role: 'Alternate Member',
+                            period: '2013 – 2014',
+                        },
+                    ],
                 },
                 {
                     organisation: 'The Home Guard  Band of Eslöv',
-                    role: 'Alternate Member',
-                    period: '2013 – 2014',
                     logo: '/hvmus.png',
-                    items: [
-                        'Drum major (deputy)',
-                        'Program council'
-                    ]
+                    roles: [
+                        {
+                            role: 'Alternate Member',
+                            period: '2013 – 2014',
+                            items: [
+                                'Drum major (deputy)',
+                                'Program council'
+                            ],
+                        },
+                    ],
                 },
                 {
                     organisation: 'Sjöbo Youth Orchestra',
-                    role: 'Board Member',
-                    period: '2006 – 2007',
                     logo: '/suo.png',
-                    items: [
-                        'Youth representative',
-                        'My first elected position in any non-profit organization!',
-                    ]
+                    roles: [
+                        {
+                            role: 'Board Member',
+                            period: '2006 – 2007',
+                            items: [
+                                'Youth representative',
+                                'My first elected position in any non-profit organization!',
+                            ],
+                        },
+                    ],
                 },
             ],
         },

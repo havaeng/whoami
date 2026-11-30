@@ -60,19 +60,51 @@
 .language-picker {
   margin-left: auto;
   display: flex;
-  align-items: center;
-  gap: 0.5rem;
-  white-space: nowrap;
-  font-size: 0.875rem;
+  padding: 2px;
+  border: 1px solid #e5e7eb;
+  border-radius: 999px;
+  background: #f9fafb;
   opacity: 0;
 }
 
-.language-picker select {
-  border: 1px solid #d1d5db;
-  border-radius: 0.5rem;
-  padding: 0.3rem 0.5rem;
-  font: inherit;
-  font-size: 0.875rem;
-  background: #fff;
+.language-option {
+  position: relative;
   cursor: pointer;
+}
+
+.language-option input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  clip-path: inset(50%);
+}
+
+.language-flag {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border: 1px solid transparent;
+  box-sizing: border-box;
+  border-radius: 999px;
+}
+
+.language-flag svg {
+  display: block;
+  width: 24px;
+  height: auto;
+}
+
+.language-option:hover .language-flag {
+  background: #f3f4f6;
+}
+
+.language-option input:checked + .language-flag {
+  background: #e0e7ff;
+  border-color: #a5b4fc;
+}
+
+.language-option input:focus-visible + .language-flag {
+  outline: 2px solid #4338ca;
+  outline-offset: -2px;
 }

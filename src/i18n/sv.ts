@@ -23,74 +23,99 @@ export const sv: TranslationDictionary = {
             entries: [
                 {
                     employer: 'SJ AB',
-                    role: 'Software Engineer',
-                    period: 'Juni 2024 – nuvarande',
                     logo: '/sj2.png',
-                    items: [
-                        'Backendutveckling, främst i Kotlin (server-side), men även Java',
-                        'Produktutveckling och förvaltning av SJ:s digitala ombordverktyg för produktionspersonal (Team Monsoon)',
-                        'Scrum Master med ansvar för att coacha teamet i ceremonier, kravhantering och team-processer',
-                        'CI/CD-arbete och förvaltning av cloud-infra genom IaC (Terraform) i Azure-miljö',
-                        'Agilt arbete och leverans i större organisationer',
-                        'Ambassadör (en av 20 på hela SJ AB) inom "Framtidståget", ett initiativ för vidareutveckling av SJ AB:s företagskultur',
+                    roles: [
+                        {
+                            role: 'Software Engineer',
+                            period: 'Juni 2024 – nuvarande',
+                            current: true,
+                            items: [
+                                'Backendutveckling, främst i Kotlin (server-side), men även Java',
+                                'Produktutveckling och förvaltning av SJ:s digitala ombordverktyg för produktionspersonal (Team Monsoon)',
+                                'Scrum Master (2025–2026) med ansvar för att coacha teamet i ceremonier, kravhantering och team-processer',
+                                'CI/CD-arbete och förvaltning av cloud-infra genom IaC (Terraform) i Azure-miljö',
+                                'Agilt arbete och leverans i större organisationer',
+                                'Ambassadör (en av 20 på hela SJ AB) inom "Framtidståget", ett initiativ för vidareutveckling av SJ AB:s företagskultur',
+                            ],
+                        },
+                        {
+                            role: 'Lokförare (deltid)',
+                            period: '2021 – nuvarande',
+                            current: true,
+                            items: [
+                                'Tjänstgöring en (1) gång i månaden för att upprätthålla lokförarlicens/kompetens',
+                            ],
+                        },
+                        {
+                            role: 'Software Engineer (praktik)',
+                            period: 'Sept. 2022 – Jan. 2023',
+                            items: [
+                                'Praktik under 4 månader i Team Monsoon som del av kandidatprogram',
+                                'Bidrog starkt till effektiv onboarding vid efterföljande anställning (2024)',
+                            ],
+                        },
+                        {
+                            role: 'Lokförare (heltid)',
+                            period: 'Aug. 2018 – 2021',
+                            items: [
+                                'Framförande av X2 och X55, stationerad först i Malmö och sedan Stockholm',
+                                'Trafik i nästan hela Sverige samt till Danmark (Köpenhamn, Kastrup m.fl.)',
+                                'Operativt ansvar för trafiksäkerhet, punktlighet och kundbemötande',
+                            ],
+                        },
                     ],
                 },
                 {
                     employer: 'Försvarsmakten',
-                    role: 'Stf C',
-                    period: 'Jan. 2026 – nuvarande',
                     logo: '/fm.png',
-                    items: [
-                        'Ställföreträdande chef för musikkåren vid 29. hemvärnsbataljonen, Södertörnsgruppen, Militärregion Mitt - \"Hemvärnets musikkår Stockholm\"',
-                        'Musikkåren är ett krigsförband som i normalläge, vid säkerhetspolitisk kris och under väpnat angrepp understödjer andra förbands själavårds- och personalvårdsfunktioner samt medverkar vid förbandsceremonier, högtidligheter, statsceremonier och högvakt vid Kungl. Slottet i Stockholm',
-                        'Personalansvar för anställda i förbandet',
-                        'Planering, samordning och genomförande av repetitioner och musikinsatser',
-                        'Verksamhetsplanering, budgetunderlag och resursprioritering',
-                        'Stöd till chef i strategiska beslut och utveckling av musikkårens långsiktiga verksamhet',
-                        'Tjänstgöring 10 dygn per år, fördelat på repetitioner, övningar, utbildningar och musikinsatser',
-                    ],
-                },
-                {
-                    employer: 'SJ AB',
-                    role: 'Lokförare',
-                    period: 'Aug. 2018 – nuvarande',
-                    logo: '/sj2.png',
-                    items: [
-                        'Tjänstgöring en (1) gång i månaden för att upprätthålla lokförarlicens/kompetens',
-                        'Framförande av X2 och X55, stationerad först i Malmö och sedan Stockholm',
-                        'Trafik i nästan hela Sverige samt till Danmark (Köpenhamn, Kastrup m.fl.)',
-                        'Operativt ansvar för trafiksäkerhet, punktlighet och kundbemötande',
-                    ],
-                },
-                {
-                    employer: 'SJ AB',
-                    role: 'Software Engineer Intern',
-                    period: 'Sept. 2022 – Jan. 2023',
-                    logo: '/sj2.png',
-                    items: [
-                        'Praktik under 4 månader i Team Monsoon som del av kandidatprogram',
-                        'Bidrog starkt till effektiv onboarding vid efterföljande anställning (2024)',
+                    roles: [
+                        {
+                            role: 'Ställföreträdande chef',
+                            period: 'Jan. 2026 – nuvarande',
+                            current: true,
+                            items: [
+                                'Ställföreträdande chef (fänrik, hemvärnsbefäl) för musikkåren vid 29. hemvärnsbataljonen, Södertörnsgruppen, Militärregion Mitt - \"Hemvärnets musikkår Stockholm\"',
+                                'Musikkåren är ett krigsförband som i normalläge, vid säkerhetspolitisk kris och under väpnat angrepp understödjer andra förbands själavårds- och personalvårdsfunktioner samt medverkar vid förbandsceremonier, högtidligheter, statsceremonier och högvakt vid Kungl. Slottet i Stockholm',
+                                'Personalansvar för anställda i förbandet',
+                                'Planering, samordning och genomförande av repetitioner och musikinsatser',
+                                'Verksamhetsplanering, budgetunderlag och resursprioritering',
+                                'Stöd till chef i strategiska beslut och utveckling av musikkårens långsiktiga verksamhet',
+                                'Tjänstgöring 10 dygn per år, fördelat på repetitioner, övningar, utbildningar och musikinsatser',
+                            ],
+                        },
+                        {
+                            role: 'Hemvärnsmusiker',
+                            period: '2011 – 2026',
+                            items: [
+                                'Instrument: trombon, eufonium, lyra',
+                                'Tjänstgöring 8 dygn per år, fördelat på repetitioner, övningar, utbildningar och musikinsatser',
+                            ],
+                        },
                     ],
                 },
                 {
                     employer: 'Transdev Sverige AB',
-                    role: 'Lokförare',
-                    period: 'Juni 2016 – Aug. 2018',
                     logo: '/transdev.jpg',
-                    items: [
-                        'Framförande av X31 inom Öresundstågstrafiken',
-                        'Körde samtliga sträckor, inklusive Danmark (Köpenhamn, Helsingör m.fl.)',
-                        'Operativt ansvar för trafiksäkerhet, punktlighet och kundbemötande',
-                    ],
+                    roles: [{
+                        role: 'Lokförare',
+                        period: 'Juni 2016 – Aug. 2018',
+                        items: [
+                            'Framförande av X31 inom Öresundstågstrafiken',
+                            'Körde samtliga sträckor, inklusive Danmark (Köpenhamn, Helsingör m.fl.)',
+                            'Operativt ansvar för trafiksäkerhet, punktlighet och kundbemötande',
+                        ],
+                    }],
                 },
                 {
                     employer: 'Local Act',
-                    role: 'Säljare',
-                    period: '2014',
                     logo: '/local-act.jpg',
-                    items: [
-                        'Försäljning av herrkläder samt made to measure-kostymer i butik på Nova Lund, Lund.',
-                    ],
+                    roles: [{
+                        role: 'Säljare',
+                        period: '2014',
+                        items: [
+                            'Försäljning av herrkläder samt made to measure-kostymer i butik på Nova Lund, Lund.',
+                        ],
+                    }],
                 },
             ],
         },
@@ -170,104 +195,130 @@ export const sv: TranslationDictionary = {
             entries: [
                 {
                     organisation: 'Militärmusiksamfundet',
-                    role: 'Ledamot',
-                    period: '2016 – 2026',
                     logo: '/mms.png',
-                    items: [
-                        'Webbansvarig 2025 - 2026',
-                        'Medalj- och utmärkelseansvarig 2018 - 2024',
-                        'Social media manager 2016 - 2018 '
-                    ]
+                    roles: [
+                        {
+                            role: 'Ledamot',
+                            period: '2016 – 2026',
+                            items: [
+                                'Webbansvarig 2025 - 2026',
+                                'Medalj- och utmärkelseansvarig 2018 - 2024',
+                                'Social media manager 2016 - 2018 '
+                            ],
+                        },
+                    ],
                 },
                 {
                     organisation: 'BRF Bergsspånet',
-                    role: 'Ledamot',
-                    period: '2023 – 2025',
                     logo: '/brf.jpg',
-                    items: [
-                        'Sekreterare'
-                    ]
+                    roles: [
+                        {
+                            role: 'Ledamot',
+                            period: '2023 – 2025',
+                            items: [
+                                'Sekreterare'
+                            ],
+                        },
+                    ],
                 },
                 {
                     organisation: 'Seko Klubb SJ Syd',
-                    role: 'Revisor',
-                    period: '2021 – 2022',
                     logo: '/seko.png',
-                    items: [
-                        'Revisor',
-                    ]
-                },
-                {
-                    organisation: 'Seko Klubb SJ Syd',
-                    role: 'Ledamot',
-                    period: '2019 – 2021',
-                    logo: '/seko.png',
-                    items: [
-                        'Kassör'
-                    ]
+                    roles: [
+                        {
+                            role: 'Revisor',
+                            period: '2021 – 2022',
+                            items: [
+                                'Revisor',
+                            ],
+                        },
+                        {
+                            role: 'Ledamot',
+                            period: '2019 – 2021',
+                            items: [
+                                'Kassör'
+                            ],
+                        },
+                    ],
                 },
                 {
                     organisation: 'Hemvärnets musikkår Lund',
-                    role: 'Ledamot',
-                    period: '2019 – 2020',
                     logo: '/hvmus.png',
-                    items: [
-                        'Kassör'
-                    ]
+                    roles: [
+                        {
+                            role: 'Ledamot',
+                            period: '2019 – 2020',
+                            items: [
+                                'Kassör'
+                            ],
+                        },
+                    ],
                 },
                 {
                     organisation: 'Göta Brass Band',
-                    role: 'Ledamot',
-                    period: '2016 - 2017',
                     logo: '/gota.png',
-                    items: [
-                        'Sekreterare'
-                    ]
-                },
-                {
-                    organisation: 'Göta Brass Band',
-                    role: 'Vice ordförande',
-                    period: '2014 – 2016',
-                    logo: '/gota.png',
-                    items: [
-                        'Vice ordförande'
-                    ]
+                    roles: [
+                        {
+                            role: 'Ledamot',
+                            period: '2016 - 2017',
+                            items: [
+                                'Sekreterare'
+                            ],
+                        },
+                        {
+                            role: 'Vice ordförande',
+                            period: '2014 – 2016',
+                            items: [
+                                'Vice ordförande'
+                            ],
+                        },
+                    ],
                 },
                 {
                     organisation: 'Marinens ungdomsmusikkår',
-                    role: 'Ledamot',
-                    period: '2014 – 2016',
                     logo: '/muk.png',
-                    items: [
-                        'Flaggtrumslagare',
-                        'Instruktör'
-                    ]
-                },
-                {
-                    organisation: 'Marinens ungdomsmusikkår',
-                    role: 'Suppleant',
-                    period: '2013 – 2014',
-                    logo: '/muk.png'
+                    roles: [
+                        {
+                            role: 'Ledamot',
+                            period: '2014 – 2016',
+                            items: [
+                                'Flaggtrumslagare',
+                                'Instruktör'
+                            ],
+                        },
+                        {
+                            role: 'Suppleant',
+                            period: '2013 – 2014',
+                        },
+                    ],
                 },
                 {
                     organisation: 'Hemvärnets musikkår Eslöv',
-                    role: 'Suppleant',
-                    period: '2013 – 2014',
                     logo: '/hvmus.png',
-                    items: [
-                        'Hemvärnstrumslagare (vik)',
-                        'Programråd'
-                    ]
+                    roles: [
+                        {
+                            role: 'Suppleant',
+                            period: '2013 – 2014',
+                            items: [
+                                'Hemvärnstrumslagare (vik)',
+                                'Programråd'
+                            ],
+                        },
+                    ],
                 },
                 {
                     organisation: 'Sjöbo ungdomsorkester',
-                    role: 'Ledamot',
-                    period: '2006 – 2007',
                     logo: '/suo.png',
-                    items: [
-                        'Ungdomsrepresentant',
-                        'Mitt första förtroendeuppdrag!',
-                    ]
+                    roles: [
+                        {
+                            role: 'Ledamot',
+                            period: '2006 – 2007',
+                            items: [
+                                'Ungdomsrepresentant',
+                                'Mitt första förtroendeuppdrag!',
+                            ],
+                        },
+                    ],
                 },
             ],
         },

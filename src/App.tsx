@@ -32,6 +32,7 @@ function App() {
     const t = translations[language]
 
     useEffect(() => {
+        document.documentElement.lang = language
         window.localStorage.setItem(LANGUAGE_STORAGE_KEY, language)
         const params = new URLSearchParams(window.location.search)
         if (params.get(LANGUAGE_QUERY_PARAM) !== language) {
