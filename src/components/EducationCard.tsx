@@ -1,22 +1,6 @@
 import {asset} from '../utils/asset'
-import {parseInlineLinks} from '../utils/parseInlineLinks'
-import type {EducationEntry, EducationItem} from '../i18n'
-
-function renderItem(item: EducationItem, index: number) {
-    if (typeof item === 'string') {
-        return <li key={index}>{parseInlineLinks(item)}</li>
-    }
-    return (
-        <li key={index}>
-            {parseInlineLinks(item.text)}
-            <ul className="sub-items">
-                {item.items.map((sub, i) => (
-                    <li key={i}>{parseInlineLinks(sub)}</li>
-                ))}
-            </ul>
-        </li>
-    )
-}
+import type {EducationEntry} from '../i18n'
+import {EntryList} from './EntryList'
 
 interface EducationCardProps {
     entry: EducationEntry
@@ -37,9 +21,7 @@ export function EducationCard({entry}: EducationCardProps) {
                     <span className="entry-credits">{entry.credits}</span>
                 </div>
             </div>
-            <ul className="content-list">
-                {entry.items.map((item, i) => renderItem(item, i))}
-            </ul>
+            <EntryList items={entry.items}/>
         </div>
     )
 }

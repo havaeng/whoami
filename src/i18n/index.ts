@@ -18,11 +18,15 @@ export type ListSection = {
   items: string[]
 }
 
+type EntryListSubItem = string | {text: string; period: string}
+
+export type EntryListItem = string | {text: string; items: EntryListSubItem[]}
+
 export type CareerRole = {
   role: string
   period?: string
   current?: boolean
-  items: string[]
+  items: EntryListItem[]
 }
 
 export type CareerEmployer = {
@@ -37,9 +41,6 @@ export type CareerSection = {
   entries: CareerEmployer[]
 }
 
-export type EducationItemGroup = { text: string; items: string[] }
-export type EducationItem = string | EducationItemGroup
-
 export type EducationEntry = {
   institution: string
   programme: string
@@ -47,7 +48,7 @@ export type EducationEntry = {
   credits: string
   period: string
   logo: string
-  items: EducationItem[]
+  items: EntryListItem[]
 }
 
 export type EducationSection = {

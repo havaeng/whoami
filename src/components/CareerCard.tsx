@@ -1,7 +1,7 @@
 import {useRef, type MouseEvent} from 'react'
 import {asset} from '../utils/asset'
-import {parseInlineLinks} from '../utils/parseInlineLinks'
 import type {CareerEmployer, CareerRole} from '../i18n'
+import {EntryList} from './EntryList'
 
 interface CareerCardProps {
     entry: CareerEmployer
@@ -52,11 +52,7 @@ function CareerRoleDetails({role}: {role: CareerRole}) {
                 {role.period && <span className="entry-period">{role.period}</span>}
                 <span className="career-role-chevron" aria-hidden="true"/>
             </summary>
-            <ul className="content-list career-role-content">
-                {role.items.map((item) => (
-                    <li key={item}>{parseInlineLinks(item)}</li>
-                ))}
-            </ul>
+            <EntryList items={role.items} className="content-list career-role-content"/>
         </details>
     )
 }

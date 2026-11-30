@@ -66,6 +66,19 @@
   margin-left: auto;
 }
 
+.entry-list-dated-item {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 0.75rem;
+}
+
+.entry-list-dated-item .entry-period {
+  margin-left: auto;
+  white-space: normal;
+  text-align: right;
+}
+
 .entry-right {
   display: flex;
   flex-direction: column;

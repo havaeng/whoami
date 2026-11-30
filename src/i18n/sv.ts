@@ -88,7 +88,29 @@ export const sv: TranslationDictionary = {
                             period: '2011 – 2026',
                             items: [
                                 'Instrument: trombon, eufonium, lyra',
-                                'Tjänstgöring 8 dygn per år, fördelat på repetitioner, övningar, utbildningar och musikinsatser',
+                                'Tjänstgöring 8 dygn per år, fördelat på repetitioner, övningar och musikinsatser',
+                                {
+                                    text: 'Inskriven',
+                                    items: [
+                                        {text: 'Hemvärnets musikkår Stockholm', period: '2025–nuvarande'},
+                                        {text: 'Hemvärnets musikkår Blekinge', period: '2016–2017'},
+                                        {text: 'Hemvärnets musikkår Lund', period: '2015–2016, 2017–2025'},
+                                        {text: 'Hemvärnets musikkår Göteborg', period: '2014–2015'},
+                                        {text: 'Hemvärnets musikkår Eslöv', period: '2011–2014'},
+                                    ],
+                                },
+                                {
+                                    text: 'Vikarie',
+                                    items: [
+                                        'Hemvärnets musikkår Borås',
+                                        'Hemvärnets musikkår Halland',
+                                        'Hemvärnets musikkår Helsingborg',
+                                        'Hemvärnets musikkår Jönköping/Huskvarna',
+                                        'Hemvärnets musikkår Kristianstad',
+                                        'Hemvärnets musikkår Militärregion Väst',
+                                        'Hemvärnets musikkår Ystad',
+                                    ],
+                                },
                             ],
                         },
                     ],
